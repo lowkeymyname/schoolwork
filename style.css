@@ -1,0 +1,33 @@
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 5px 10px;
+  transition: background-color 0.5s;
+  border-radius: 5px;
+}
+
+nav a:visited {
+  color: white;
+}
+
+nav a:hover {
+  background-color: rgb(50, 80, 65);
+  border-radius: 5px;
+  color: white;
+}
+
+nav a.active {
+  background-color: rgb(40, 80, 55);
+  border-radius: 5px;
+  color: white;
+}
+p 
+{
+	color: white;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
